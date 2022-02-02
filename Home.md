@@ -1,6 +1,6 @@
 # Welcome to the flexible-pomodoro-tree wiki!
 
 
-###Here are the meeting notes:
+### Here are the meeting notes:
 
 [Meeting notes: Feb 2, 2022](https://github.com/tgao1337/flexible-pomodoro-tree/wiki/Meeting-notes:-Feb-2,-2022)
