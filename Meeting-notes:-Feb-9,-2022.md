@@ -6,7 +6,7 @@ Tasks for today:
 - #3 was completed and closed and moved to review then done.
 
 - Assigned Nick to LED and Display #28, moved todo to in-progress
-- Assigned Tommy to Piezzo #26, moved todo to in-progress
+- Assigned Tommy to Piezzo #26, split into #29, #30, #32, #35
 - Assigned Shahzeb to Display #27, moved todo to in-progress
 - Assigned Nick to start report shell #10, moved todo to in-progress
 - Assigned all to work and review background of report, moved todo to in-progress
