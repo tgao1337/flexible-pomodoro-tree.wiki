@@ -6,6 +6,6 @@ We then discussed which issues to move from to do to in progress for this upcomi
 We added the new pending task for Basic UX principles. 
 
 Assigned issues for this week:
-Issues #36 and #37 were assigned to Shahzeb.
-Issues #32 and #35 were assigned to Tommy.
-Issues #38 and #40 were assigned to Nicholas.
+- Issues #36 and #37 were assigned to Shahzeb.
+- Issues #32 and #35 were assigned to Tommy.
+- Issues #38 and #40 were assigned to Nicholas.
