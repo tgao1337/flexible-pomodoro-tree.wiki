@@ -11,3 +11,5 @@ Nick will work on 41 with some help from Shahzeb and Tommy.
 Shahzeb and Tommy finish 56.
 
 Work on individual assignment and 25 demo video for the design competition.
+
+We got buttons!
