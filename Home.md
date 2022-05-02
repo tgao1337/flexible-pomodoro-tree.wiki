@@ -29,3 +29,5 @@
 
 - [Meeting notes: April 27, 2022](https://github.com/tgao1337/flexible-pomodoro-tree/wiki/Meeting-notes:-April-27,-2022)
 
+- [Meeting notes: May 02, 2022](https://github.com/tgao1337/flexible-pomodoro-tree/wiki/Meeting-notes:-May-02,-2022)
+
